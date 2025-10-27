@@ -2,8 +2,6 @@
 content_type: page
 description: This section provides information on required texts for the course and
   the schedule of readings by session and topic.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Readings
 ocw_type: CourseSection
@@ -14,11 +12,11 @@ uid: 00905a8d-24d9-24e8-d4d0-be8bf03447fe
 Required Texts
 --------------
 
-Twain, Mark. _Pudd'nhead Wilson_ \[1894\]. New York, NY: Bantam Classics, 1984. ISBN: 9780553211580. The [e-text](http://www.gutenberg.org/etext/102) is available from Project Gutenberg.
+Twain, Mark. _Pudd'nhead Wilson_ \[1894\]. New York, NY: Bantam Classics, 1984. ISBN: 9780553211580. The {{% resource_link "65169e4a-fba8-4f6e-ae6f-1cc78716615f" "e-text" %}} is available from Project Gutenberg.
 
-Chesnut, Charles. _The Marrow of Tradition_ \[1901\]. New York, NY: Penguin Classics, 1993. ISBN: 9780140186864. The [e-text](http://www.gutenberg.org/etext/11228) is available from Project Gutenberg.
+Chesnut, Charles. _The Marrow of Tradition_ \[1901\]. New York, NY: Penguin Classics, 1993. ISBN: 9780140186864. The {{% resource_link "c3fe32a7-cab2-4344-a701-f23d2e4a867d" "e-text" %}} is available from Project Gutenberg.
 
-Johnson, James Weldon. _Autobiography of an Ex-Coloured Man_ \[1912\]. New York, NY: Vintage, 1989. ISBN: 9780679727538. The [e-text](http://www.gutenberg.org/etext/11012) is available from Project Gutenberg.
+Johnson, James Weldon. _Autobiography of an Ex-Coloured Man_ \[1912\]. New York, NY: Vintage, 1989. ISBN: 9780679727538. The {{% resource_link "71361691-12b6-4594-80d7-b3887d272a2f" "e-text" %}} is available from Project Gutenberg.
 
 Larsen, Nella. _Passing_ \[1929\]. New York, NY: Penguin Classics, 2003. ISBN: 9780142437278.
 
@@ -79,7 +77,7 @@ Chapelle, Dave. "When Keeping it Real Goes Wrong." In Episode 20 of _Chapelle's 
 Herman Melville
 {{< tdclose >}}
 {{< tdopen >}}
-Melville, Herman. "Benito Cereno." \[1856\] In _The Piazza Tales and other Prose Pieces, 1839-1860_. Evanston, IL: Northwestern University Press, 1987. ISBN: 9780810105515. The [e-text](http://www.gutenberg.org/etext/15859) is available from Project Gutenberg.
+Melville, Herman. "Benito Cereno." \[1856\] In _The Piazza Tales and other Prose Pieces, 1839-1860_. Evanston, IL: Northwestern University Press, 1987. ISBN: 9780810105515. The {{% resource_link "95c94e2b-9d79-4e6d-948f-d593ba6f0dc6" "e-text" %}} is available from Project Gutenberg.
 {{< tdclose >}}
 
 {{< trclose >}}
@@ -294,7 +292,7 @@ In-class film: _Paris is Burning_
 {{< tdopen >}}
 
 
-[_Paris is Burning_](http://www.imdb.com/title/tt0100332/). Directed by Jennie Livingston, 1990.
+{{% resource_link "4d7c2d2d-5548-4d3e-a5c3-9b935baec489" "_Paris is Burning_" %}}. Directed by Jennie Livingston, 1990.
 
 Butler, Judith P. "Gender is Burning: Questions of Appropriation and Subversion." In _Bodies That Matter: On the Discursive Limits of Sex_. New York, NY: Routledge, 1993. ISBN: 9780415903660.
 
@@ -390,7 +388,7 @@ _Black No More_, chapters 7-end.
 In-class film: _Six Degrees of Separation_
 {{< tdclose >}}
 {{< tdopen >}}
-[_Six Degrees of Separation_](http://www.imdb.com/title/tt0108149/). Directed by Fred Schepisi, 1993.
+{{% resource_link "e74e4898-046e-4106-8bc5-7a20acb69688" "_Six Degrees of Separation_" %}}. Directed by Fred Schepisi, 1993.
 {{< tdclose >}}
 
 {{< trclose >}}
